@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "chrome-noasset",
+  "version": "1.0",
+  "description": "Disable videos, audio, images, or load only text to speed up page loading on slow networks",
+  "permissions": [
+    "declarativeNetRequest",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "chrome-noasset"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "chrome-noasset@meyt.github.io",
+      "strict_min_version": "109.0"
+    }
+  }
+}
